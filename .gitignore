@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+server/node_modules/
+ml-service/venv/
+ml-service/env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Build output
+dist/
+build/
+.next/
+
+# Environment variables (NEVER commit these)
+.env
+.env.local
+.env.*
+!.env.example
+server/.env
+server/.env.local
+server/.env.*
+!server/.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Uploads (user files)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# Frameworks cache
+.vite/
+.eslintcache

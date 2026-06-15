@@ -1,0 +1,30 @@
+# FasalNiti ML Microservice — Python Dependencies
+# ─────────────────────────────────────────────────────
+# Core API framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.7.0
+
+# HTTP + data
+requests==2.32.3
+pandas==2.2.2
+numpy==1.26.4
+
+# Forecasting (Prophet for PIM — price intelligence module)
+prophet==1.1.5
+joblib==1.4.2
+
+# ML (for crop scoring + severity detection)
+scikit-learn==1.5.0
+
+# Optional: gradient boosting (better yield prediction)
+# xgboost==2.1.0
+# lightgbm==4.4.0
+
+# Optional: deep learning (Grad-CAM severity heatmaps — future)
+# torch==2.3.0
+# torchvision==0.18.0
+
+# Visualization (for benchmark notebook)
+# matplotlib==3.9.0
+# seaborn==0.13.2

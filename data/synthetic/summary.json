@@ -1,0 +1,7 @@
+{
+  "scenarios": 300,
+  "avg_revenue_improvement_pct": 0.29,
+  "avg_oracle_regret_reduction": 426.77,
+  "pct_scenarios_improved": 1.0,
+  "generated_at": "2026-06-15T15:43:08.669979"
+}
